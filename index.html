@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Hassan | Full-Stack Developer & Video Editor</title>
+
+    <!-- ===== SEO META TAGS ===== -->
+    <meta name="description" content="Muhammad Hassan — Full-Stack Developer from Bannu, Pakistan. I build fast, clean MERN stack web applications and craft engaging cinematic video edits. Available for freelance work.">
+    <meta name="keywords" content="Muhammad Hassan, Full-Stack Developer, MERN Stack, React Developer, Node.js, Video Editor, Pakistan, Freelance Developer">
+    <meta name="author" content="Muhammad Hassan">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://mhassan.dev/">
+
+    <!-- ===== OPEN GRAPH (Social Sharing) ===== -->
+    <meta property="og:title" content="Muhammad Hassan | Full-Stack Developer">
+    <meta property="og:description" content="Building premium digital experiences with MERN Stack & crafting cinematic video edits. Based in Pakistan, available worldwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mhassan.dev/">
+
+    <!-- ===== GOOGLE FONTS ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ===== ICON LIBRARY ===== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- ===== AOS ANIMATION LIBRARY ===== -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- ===== CUSTOM CSS ===== -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ================= FLOATING PILL NAVBAR ================= -->
+    <div class="mh-nav-wrapper">
+        <nav class="mh-premium-nav" id="mh-navbar">
+            <div class="mh-nav-container">
+
+                <!-- Brand Logo -->
+                <a href="#home" class="mh-brand-logo">
+                    M. Hassan<span class="mh-accent-dot">.</span>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <ul class="mh-nav-links" id="mh-nav-links">
+                    <li><a href="#home"     class="mh-nav-link active">Home</a></li>
+                    <li><a href="#about"    class="mh-nav-link">About</a></li>
+                    <li><a href="#skills"   class="mh-nav-link">Skills</a></li>
+                    <li><a href="#projects" class="mh-nav-link">Work</a></li>
+                    <li><a href="video-editor.html" class="mh-nav-link">Video Edits</a></li>
+                    <!-- Mobile Only Contact Button -->
+                    <li class="mh-mobile-only"><a href="#contact" class="mh-btn-primary">Let's Talk</a></li>
+                </ul>
+
+                <!-- Right: Theme Toggle + CTA + Hamburger -->
+                <div class="mh-nav-actions">
+                    <button id="mh-theme-toggle" class="mh-icon-btn" aria-label="Toggle Dark Mode">
+                        <i class="fas fa-moon" id="mh-theme-icon"></i>
+                    </button>
+                    <a href="#contact" class="mh-btn-primary mh-desktop-only">Let's Talk</a>
+                    <button class="mh-hamburger" id="mh-hamburger" aria-label="Open Menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+
+
+    <!-- ================= HERO SECTION — TWO COLUMN ================= -->
+    <section id="home" class="mh-hero">
+        <!-- Background gradient -->
+        <div class="mh-hero-bg"></div>
+
+        <div class="mh-hero-container">
+
+            <!-- Left: Text & CTAs -->
+            <div class="mh-hero-text">
+
+                <!-- Availability Badge -->
+                <div class="mh-badge" data-aos="fade-up" data-aos-duration="900">
+                    <span class="mh-pulse-dot"></span>
+                    Available for new opportunities
+                </div>
+
+                <!-- Main Heading -->
+                <h1 class="mh-hero-title" data-aos="fade-up" data-aos-duration="900" data-aos-delay="80">
+                    Hi, I'm Muhammad Hassan
+                    <span class="mh-hero-serif">Full-Stack<br>Developer.</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="mh-hero-subtitle" data-aos="fade-up" data-aos-duration="900" data-aos-delay="160">
+                    I engineer fast, beautiful web applications and craft cinematic video experiences that leave a lasting impression.
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="mh-hero-cta" data-aos="fade-up" data-aos-duration="900" data-aos-delay="240">
+                    <a href="#projects" class="mh-btn-hero-primary">
+                        View My Work <i class="fas fa-arrow-down"></i>
+                    </a>
+                    <!-- TODO: Replace href with your actual CV file path, e.g., href="assets/Muhammad-Hassan-CV.pdf" -->
+                    <a href="assets/Hassan CV.pdf" class="mh-btn-hero-secondary" download>
+                        Download CV <i class="fas fa-download"></i>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Right: Profile Photo -->
+            <div class="mh-hero-photo-col" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="mh-photo-wrapper">
+                    <div class="mh-photo-blob"></div>
+                    <div class="mh-photo-ring"></div>
+                    <div class="mh-photo-circle">
+                        <!-- TODO: Replace with your actual photo: assets/your-photo.jpg -->
+                        <img src="assets/hassan.png" alt="Muhammad Hassan — Full-Stack Developer">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= MARQUEE TICKER STRIP ================= -->
+    <div class="mh-marquee-section" aria-hidden="true">
+        <div class="mh-marquee-track">
+            <!-- Duplicated for seamless loop -->
+            <div class="mh-marquee-content">
+                <span>✦</span> Full-Stack Developer
+                <span>✦</span> React.js &amp; Node.js
+                <span>✦</span> MERN Stack
+                <span>✦</span> Video Editor
+                <span>✦</span> Open to Freelance
+                <span>✦</span> Based in Pakistan
+                <span>✦</span> Electron.js Apps
+                <span>✦</span> Adobe Premiere Pro
+                <span>✦</span> UI/UX Focused
+            </div>
+            <div class="mh-marquee-content" aria-hidden="true">
+                <span>✦</span> Full-Stack Developer
+                <span>✦</span> React.js &amp; Node.js
+                <span>✦</span> MERN Stack
+                <span>✦</span> Video Editor
+                <span>✦</span> Open to Freelance
+                <span>✦</span> Based in Pakistan
+                <span>✦</span> Electron.js Apps
+                <span>✦</span> Adobe Premiere Pro
+                <span>✦</span> UI/UX Focused
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+    <section id="about" class="mh-about-premium">
+        <div class="mh-about-bg"></div>
+
+        <div class="mh-about-layout">
+
+            <!-- Left: Text + Stats + CV Button -->
+            <div class="mh-about-text">
+                <h2 class="mh-section-title" data-aos="fade-right" data-aos-duration="1000">
+                    About <span class="mh-serif-italic">Me.</span>
+                </h2>
+
+                <p class="mh-about-desc" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100">
+                    I am a passionate creator from Bannu, Pakistan. I love turning complex ideas into simple, beautiful, and easy-to-use digital experiences.
+                    <br><br>
+                    Whether I'm writing logic for a dynamic web application or color-grading a cinematic video, my goal is always to deliver absolute perfection.
+                </p>
+
+                <!-- Stats Row -->
+                <div class="mh-stats-row" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="150">
+                    <div class="mh-stat-item">
+                        <span class="mh-stat-number">2+</span>
+                        <span class="mh-stat-label">Years Experience</span>
+                    </div>
+                    <div class="mh-stat-item">
+                        <span class="mh-stat-number">9+</span>
+                        <span class="mh-stat-label">Projects Delivered</span>
+                    </div>
+                    <div class="mh-stat-item">
+                        <span class="mh-stat-number">100%</span>
+                        <span class="mh-stat-label">Client Satisfaction</span>
+                    </div>
+                </div>
+             </div>
+
+            <!-- Right: Skill Cards -->
+            <div class="mh-about-skills">
+
+                <!-- Web Dev Card -->
+                <div class="mh-premium-card" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="mh-card-icon"><i class="fas fa-laptop-code"></i></div>
+                    <div class="mh-card-content">
+                        <h3>Web Development</h3>
+                        <p>I build fast, responsive, and clean full-stack applications using the MERN stack, PHP & MySQL with a focus on performance and user experience.</p>
+                    </div>
+                </div>
+
+                <!-- Video Editing Card -->
+                <div class="mh-premium-card" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="350">
+                    <div class="mh-card-icon"><i class="fas fa-film"></i></div>
+                    <div class="mh-card-content">
+                        <h3>Video Editing</h3>
+                        <p>I craft engaging visual stories with smooth transitions, crisp audio mixes, and cinematic color grading using Premiere Pro and CapCut.</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Apps Card -->
+                <div class="mh-premium-card" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="500">
+                    <div class="mh-card-icon"><i class="fas fa-desktop"></i></div>
+                    <div class="mh-card-content">
+                        <h3>Desktop Applications</h3>
+                        <p>I build cross-platform desktop apps using Electron.js — from enterprise billing systems to productivity tools.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= SKILLS SECTION ================= -->
+    <section id="skills" class="mh-skills-app-layout">
+        <div class="mh-container">
+
+            <div class="mh-section-header" data-aos="fade-up" data-aos-duration="900">
+                <h2 class="mh-section-title">Technical <span class="mh-serif-italic">Arsenal.</span></h2>
+                <p class="mh-section-subtitle">My core engineering stack for building scalable, production-ready applications.</p>
+            </div>
+
+            <div class="mh-app-grids-wrapper">
+
+                <!-- Frontend -->
+                <div class="mh-tech-category" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+                    <h3 class="mh-category-heading">Frontend</h3>
+                    <div class="mh-tech-grid">
+                        <div class="mh-tech-tile"><i class="fab fa-html5" style="color:#E44D26"></i><span>HTML5</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-css3-alt" style="color:#1572B6"></i><span>CSS3</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-js" style="color:#F7DF1E"></i><span>JavaScript</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-react" style="color:#61DAFB"></i><span>React.js</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-bootstrap" style="color:#7952B3"></i><span>Bootstrap</span></div>
+                        <div class="mh-tech-tile">
+                            <!-- Tailwind CSS custom icon text since FA doesn't have it -->
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#06B6D4" style="width:2.2rem;height:2.2rem;transition:all 0.4s ease;position:relative;z-index:1;"><path d="M12 6C9.33 6 7.67 7.33 7 10c1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35C13.27 10.8 14.33 12 16 12c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C14.73 7.2 13.67 6 12 6zm-5 6C4.33 12 2.67 13.33 2 16c1-1.33 2.17-1.83 3.5-1.5.76.19 1.31.74 1.91 1.35C8.27 16.8 9.33 18 11 18c2.67 0 4.33-1.33 5-4-1 1.33-2.17 1.83-3.5 1.5-.76-.19-1.31-.74-1.91-1.35C9.73 13.2 8.67 12 7 12z"/></svg>
+                            <span>Tailwind</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backend & Databases -->
+                <div class="mh-tech-category" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+                    <h3 class="mh-category-heading">Backend &amp; Databases</h3>
+                    <div class="mh-tech-grid">
+                        <div class="mh-tech-tile"><i class="fab fa-node-js" style="color:#339933"></i><span>Node.js</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-code-branch" style="color:#aaa"></i><span>Express.js</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-node-js" style="color:#339933"></i><span>Electron.js</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-php" style="color:#777BB4"></i><span>PHP</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-database" style="color:#4479A1"></i><span>MySQL</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-leaf" style="color:#47A248"></i><span>MongoDB</span></div>
+                    </div>
+                </div>
+
+                <!-- Tools & Video Editing -->
+                <div class="mh-tech-category" data-aos="fade-up" data-aos-duration="900" data-aos-delay="300">
+                    <h3 class="mh-category-heading">Tools &amp; Video Editing</h3>
+                    <div class="mh-tech-grid">
+                        <div class="mh-tech-tile"><i class="fab fa-git-alt" style="color:#F05032"></i><span>Git</span></div>
+                        <div class="mh-tech-tile"><i class="fab fa-github"></i><span>GitHub</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-cloud-upload-alt" style="color:#00C7B7"></i><span>Netlify</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-bolt" style="color:#646CFF"></i><span>Vite</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-cut" style="color:#aaa"></i><span>CapCut</span></div>
+                        <div class="mh-tech-tile"><i class="fas fa-video" style="color:#9999FF"></i><span>Premiere Pro</span></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= PROJECTS SECTION ================= -->
+    <section id="projects" class="mh-projects-premium">
+        <div class="mh-container">
+
+            <div class="mh-section-header" data-aos="fade-up" data-aos-duration="900">
+                <h2 class="mh-section-title">Featured <span class="mh-serif-italic">Projects.</span></h2>
+                <p class="mh-section-subtitle">A curated selection of my recent work — from enterprise desktop apps to interactive web experiences.</p>
+            </div>
+
+            <!-- 3-Column Card Grid -->
+            <div class="mh-projects-grid" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+
+                <!-- Project 1: Cognito-Soft Agency (FEATURED) -->
+                <div class="mh-project-card">
+                    <span class="mh-featured-badge">⭐ Featured</span>
+                    <div class="mh-project-img-wrapper">
+                        <img src="assets/project-cognito.png" alt="Cognito-Soft Agency — MERN Stack Website">
+                    </div>
+                    <div class="mh-project-content">
+                        <h3>Cognito-Soft </h3>
+                        <p>A full-scale software agency website built with the MERN Stack — featuring dynamic service listings, animated sections, and a complete client inquiry system.</p>
+                        <div class="mh-tech-tags">
+                            <span>JavaScript</span>
+                            <span>Bootstrap</span>
+                            <span>AOS</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                        </div>
+                        <!-- STATUS: COMPLETED -->
+                        <div class="mh-project-status-bar">
+                            <a href="https://cognito-soft.com/" class="mh-status-btn mh-status-live" target="_blank" rel="noopener">
+                                <i class="fas fa-circle-check"></i> Live Preview
+                                <i class="fas fa-arrow-up-right-from-square mh-status-arrow"></i>
+                            </a>
+                            <a href="#" class="mh-status-github" target="_blank" rel="noopener" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Probuilt Pvt Ltd -->
+                <div class="mh-project-card">
+                    <div class="mh-project-img-wrapper">
+                        <img src="assets/project-probuilt.jpg" alt="Probuilt Pvt Ltd — Corporate Website">
+                    </div>
+                    <div class="mh-project-content">
+                        <h3>Probuilt Pvt Ltd</h3>
+                        <p>A professional corporate website for a construction company — fully responsive layout with service listings, contact form, and Bootstrap grid.</p>
+                        <div class="mh-tech-tags">
+                            <span>Bootstrap</span>
+                            <span>JavaScript</span>
+                            <span>HTML5</span>
+                        </div>
+                        <!-- STATUS: COMPLETED -->
+                        <div class="mh-project-status-bar">
+                            <a href="https://probuilt-pvt-ltd.netlify.app/" class="mh-status-btn mh-status-live" target="_blank" rel="noopener">
+                                <i class="fas fa-circle-check"></i> Live Preview
+                                <i class="fas fa-arrow-up-right-from-square mh-status-arrow"></i>
+                            </a>
+                            <a href="https://github.com/Mhassankhan12/Road-Construction--project-" class="mh-status-github" target="_blank" rel="noopener" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Modern Age Calculator -->
+                <div class="mh-project-card">
+                    <div class="mh-project-img-wrapper">
+                        <img src="assets/project-agecalc.jpg" alt="Modern Age Calculator — JavaScript Web App">
+                    </div>
+                    <div class="mh-project-content">
+                        <h3>Modern Age Calculator</h3>
+                        <p>A fast, interactive web-based utility application that instantly calculates precise age details — deployed and hosted via Netlify.</p>
+                        <div class="mh-tech-tags">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <!-- STATUS: COMPLETED -->
+                        <div class="mh-project-status-bar">
+                            <a href="https://hassan-age-calc.netlify.app/" class="mh-status-btn mh-status-live" target="_blank" rel="noopener">
+                                <i class="fas fa-circle-check"></i>Live Preview
+                                <i class="fas fa-arrow-up-right-from-square mh-status-arrow"></i>
+                            </a>
+                            <a href="https://github.com/Mhassankhan12/age-calculator" class="mh-status-github" target="_blank" rel="noopener" aria-label="GitHub">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- View All Button -->
+            <div class="mh-projects-footer" data-aos="fade-up" data-aos-duration="900" data-aos-delay="400">
+                <a href="all-project.html" class="mh-btn-outline">
+                     All Projects <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <section id="contact" class="mh-contact-ultimate">
+        <div class="mh-contact-glow"></div>
+
+        <div class="mh-container">
+
+            <div class="mh-section-header" data-aos="fade-up" data-aos-duration="900">
+                <h2 class="mh-section-title">Let's <span class="mh-serif-italic">Connect.</span></h2>
+                <p class="mh-section-subtitle">Drop your details below and I'll reply instantly via WhatsApp. Let's build something great together.</p>
+            </div>
+
+            <div class="mh-bento-contact-wrapper" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+
+                <!-- Left Panel: Info -->
+                <div class="mh-bento-info">
+
+                    <!-- Animated availability -->
+                    <div class="mh-contact-avail">
+                        <span class="mh-pulse-dot"></span> Open to Work
+                    </div>
+
+                    <h3>Got an idea?<br>Let's bring it to life.</h3>
+                    <p>I'm currently available for freelance projects, long-term collaborations, and exciting opportunities.</p>
+
+                    <div class="mh-bento-details">
+                        <div class="mh-bento-item">
+                            <i class="fas fa-envelope"></i>
+                            <!-- TODO: Replace with your real email -->
+                            <span>hello@mhassan.dev</span>
+                        </div>
+                        <div class="mh-bento-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Bannu, KPK, Pakistan</span>
+                        </div>
+                        <div class="mh-bento-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+92 332 884 7147</span>
+                        </div>
+                    </div>
+
+                    <div class="mh-bento-socials">
+                        <!-- TODO: Replace # with your real GitHub, Facebook, LinkedIn URLs -->
+                        <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <!-- Right Panel: Form -->
+                <div class="mh-bento-form-area">
+                    <form id="mh-whatsapp-form" class="mh-attractive-form">
+
+                        <div class="mh-form-row">
+                            <div class="mh-input-box">
+                                <label for="wa-name">Your Name</label>
+                                <input type="text" id="wa-name" placeholder="John Doe" required>
+                            </div>
+                            <div class="mh-input-box">
+                                <label for="wa-service">Service Needed</label>
+                                <select id="wa-service" required>
+                                    <option value="" disabled selected>Select a service...</option>
+                                    <option value="Web Development">Web Development</option>
+                                    <option value="UI/UX Design">UI/UX Design</option>
+                                    <option value="Desktop Application">Desktop Application</option>
+                                    <option value="Video Editing">Video Editing</option>
+                                    <option value="Other / Just want to talk">Other / Just want to talk</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mh-input-box">
+                            <label for="wa-message">Project Details</label>
+                            <textarea id="wa-message" rows="4" placeholder="Tell me about your project, goals, budget, and timeline..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="mh-btn-ultimate">
+                            Send via WhatsApp <i class="fab fa-whatsapp"></i>
+                        </button>
+
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="mh-footer-redesigned">
+        <div class="mh-container">
+
+            <div class="mh-footer-grid-pro">
+
+                <!-- Column 1: Brand -->
+                <div class="mh-footer-brand-col" data-aos="fade-up" data-aos-duration="900">
+                    <a href="#home" class="mh-brand-logo">
+                        M. Hassan<span class="mh-accent-dot">.</span>
+                    </a>
+                    <p class="mh-footer-text">
+                        A Full-Stack Developer engineering premium digital experiences. Let's build something extraordinary together.
+                    </p>
+                    <div class="mh-footer-socials">
+                        <!-- TODO: Replace with your real social URLs -->
+                        <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <!-- Column 2: Quick Links -->
+                <div class="mh-footer-links-col" data-aos="fade-up" data-aos-duration="900" data-aos-delay="120">
+                    <h3><i class="fas fa-link"></i> Quick Links</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="#about"><i class="fas fa-angle-right"></i> About</a></li>
+                        <li><a href="#skills"><i class="fas fa-angle-right"></i> Skills</a></li>
+                        <li><a href="#projects"><i class="fas fa-angle-right"></i> Projects</a></li>
+                        <li><a href="video-editor.html"><i class="fas fa-angle-right"></i> Video Edits</a></li>
+                        <li><a href="#contact"><i class="fas fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Contact Info -->
+                <div class="mh-footer-contact-col" data-aos="fade-up" data-aos-duration="900" data-aos-delay="240">
+                    <h3><i class="fas fa-address-book"></i> Get in Touch</h3>
+                    <ul class="mh-footer-contact-list">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email Me</span>
+                                <!-- TODO: Replace with your real email -->
+                                <a href="mailto:hello@mhassan.dev">hello@mhassan.dev</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <span>WhatsApp</span>
+                                <a href="https://wa.me/923328847147" target="_blank" rel="noopener">+92 332 884 7147</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <span>Location</span>
+                                <p>Bannu, KPK, Pakistan</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Bottom Bar -->
+            <div class="mh-footer-bottom-bar" data-aos="fade-up" data-aos-duration="900">
+                <p class="mh-copyright">&copy; 2026 Muhammad Hassan. Crafted with passion &amp; precision.</p>
+                <a href="#home" class="mh-btn-back-top" aria-label="Back to Top">
+                    <i class="fas fa-arrow-up"></i>
+                </a>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- AOS Animation Library JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>

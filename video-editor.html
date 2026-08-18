@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Editing Portfolio | Muhammad Hassan</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Muhammad Hassan's Video Editing Portfolio — cinematic edits, YouTube content, promotional videos, and social media reels crafted with Adobe Premiere Pro and CapCut.">
+    <meta name="author" content="Muhammad Hassan">
+    <meta property="og:title" content="Video Editing Portfolio | M. Hassan">
+    <meta property="og:description" content="Cinematic video edits, YouTube content, reels, and promotional videos by Muhammad Hassan.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Main CSS + Page CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/video-editor.css">
+</head>
+<body>
+
+    <!-- ================= NAVBAR (matches main site exactly) ================= -->
+    <div class="mh-nav-wrapper">
+        <nav class="mh-premium-nav">
+            <div class="mh-nav-container">
+
+                <a href="index.html" class="mh-brand-logo">
+                    M. Hassan<span class="mh-accent-dot">.</span>
+                </a>
+
+                <ul class="mh-nav-links" id="mh-nav-links">
+                    <li><a href="index.html"            class="mh-nav-link">Home</a></li>
+                    <li><a href="index.html#about"      class="mh-nav-link">About</a></li>
+                    <li><a href="index.html#skills"     class="mh-nav-link">Skills</a></li>
+                    <li><a href="index.html#projects"   class="mh-nav-link">Work</a></li>
+                    <li><a href="video-editor.html"     class="mh-nav-link active">Video Edits</a></li>
+                    <li class="mh-mobile-only"><a href="index.html#contact" class="mh-btn-primary">Let's Talk</a></li>
+                </ul>
+
+                <div class="mh-nav-actions">
+                    <button id="mh-theme-toggle" class="mh-icon-btn" aria-label="Toggle Dark Mode">
+                        <i class="fas fa-moon" id="mh-theme-icon"></i>
+                    </button>
+                    <a href="index.html#contact" class="mh-btn-primary mh-desktop-only">Let's Talk</a>
+                    <button class="mh-hamburger" id="mh-hamburger" aria-label="Open Menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+
+            </div>
+        </nav>
+    </div>
+
+
+    <!-- ================= CINEMATIC HERO ================= -->
+    <section class="ve-hero">
+        <div class="ve-hero-bg">
+            <img src="assets/video-editor-hero.jpg" alt="Video Editing Studio" class="ve-hero-img">
+            <div class="ve-hero-overlay"></div>
+        </div>
+
+        <div class="ve-hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <div class="ve-hero-tag">
+                <i class="fas fa-film"></i> Video Editing Portfolio
+            </div>
+            <h1 class="ve-hero-title">
+                Visual Stories,<br>
+                <span class="mh-serif-italic">Cinematic Precision.</span>
+            </h1>
+            <p class="ve-hero-sub">
+                From YouTube content to promotional reels — I craft every frame with intention, rhythm, and a cinematic eye.
+            </p>
+            <!-- TODO: Replace with your YouTube channel or showreel link -->
+            <a href="#" target="_blank" rel="noopener" class="ve-play-btn">
+                <span class="ve-play-icon"><i class="fas fa-play"></i></span>
+                Watch Showreel
+            </a>
+        </div>
+
+        <!-- Scroll hint -->
+        <div class="ve-scroll-hint" aria-hidden="true">
+            <span>Scroll</span>
+            <div class="ve-scroll-line"></div>
+        </div>
+    </section>
+
+
+    <!-- ================= TOOLS STRIP ================= -->
+    <div class="ve-tools-strip">
+        <div class="mh-container">
+            <div class="ve-tools-row">
+                <div class="ve-tool-item">
+                    <i class="fas fa-video"></i>
+                    <span>Adobe Premiere Pro</span>
+                </div>
+                <div class="ve-tool-divider"></div>
+                <div class="ve-tool-item">
+                    <i class="fas fa-cut"></i>
+                    <span>CapCut</span>
+                </div>
+                <div class="ve-tool-divider"></div>
+                <div class="ve-tool-item">
+                    <i class="fas fa-music"></i>
+                    <span>Audio Mixing</span>
+                </div>
+                <div class="ve-tool-divider"></div>
+                <div class="ve-tool-item">
+                    <i class="fas fa-palette"></i>
+                    <span>Color Grading</span>
+                </div>
+                <div class="ve-tool-divider"></div>
+                <div class="ve-tool-item">
+                    <i class="fas fa-magic"></i>
+                    <span>Motion Graphics</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ================= VIDEO PROJECTS GRID ================= -->
+    <section class="ve-projects-section">
+        <div class="mh-container">
+
+            <div class="mh-section-header" data-aos="fade-up" data-aos-duration="900">
+                <h2 class="mh-section-title">Edit <span class="mh-serif-italic">Portfolio.</span></h2>
+                <p class="mh-section-subtitle">A selection of my video projects — each one crafted with a distinct visual identity and story.</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="ve-filter-bar" data-aos="fade-up" data-aos-duration="900" data-aos-delay="100">
+                <button class="ve-filter-btn active" data-filter="all">All Projects</button>
+                <button class="ve-filter-btn" data-filter="youtube">YouTube</button>
+                <button class="ve-filter-btn" data-filter="promo">Promotional</button>
+                <button class="ve-filter-btn" data-filter="reel">Reels</button>
+            </div>
+
+            <!-- Video Cards Grid -->
+            <div class="ve-grid" data-aos="fade-up" data-aos-duration="900" data-aos-delay="200">
+
+                <!-- Card 1 -->
+                <div class="ve-video-card" data-category="youtube">
+                    <div class="ve-card-thumb">
+                        <img src="assets/video-editor-hero.jpg" alt="YouTube Video Edit">
+                        <div class="ve-card-overlay">
+                            <!-- TODO: Replace with your real video link -->
+                            <a href="#" target="_blank" rel="noopener" class="ve-watch-btn" aria-label="Watch Video">
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="ve-duration-badge">4:28</div>
+                    </div>
+                    <div class="ve-card-info">
+                        <div class="ve-card-type"><i class="fab fa-youtube"></i> YouTube</div>
+                        <h3>Cinematic Vlog Edit</h3>
+                        <p>Dynamic travel vlog with motion-synced cuts, color grading, and ambient sound design.</p>
+                        <div class="ve-card-tools">
+                            <span>Premiere Pro</span>
+                            <span>Color Grading</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="ve-video-card" data-category="promo">
+                    <div class="ve-card-thumb">
+                        <img src="assets/video-editor-hero.jpg" alt="Promotional Video Edit">
+                        <div class="ve-card-overlay">
+                            <!-- TODO: Replace with your real video link -->
+                            <a href="#" target="_blank" rel="noopener" class="ve-watch-btn" aria-label="Watch Video">
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="ve-duration-badge">1:15</div>
+                    </div>
+                    <div class="ve-card-info">
+                        <div class="ve-card-type"><i class="fas fa-bullhorn"></i> Promotional</div>
+                        <h3>Product Promo Ad</h3>
+                        <p>High-energy promotional video for a local brand with kinetic typography and precise audio sync.</p>
+                        <div class="ve-card-tools">
+                            <span>CapCut</span>
+                            <span>Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="ve-video-card" data-category="reel">
+                    <div class="ve-card-thumb">
+                        <img src="assets/video-editor-hero.jpg" alt="Social Media Reel">
+                        <div class="ve-card-overlay">
+                            <!-- TODO: Replace with your real video link -->
+                            <a href="#" target="_blank" rel="noopener" class="ve-watch-btn" aria-label="Watch Video">
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="ve-duration-badge">0:30</div>
+                    </div>
+                    <div class="ve-card-info">
+                        <div class="ve-card-type"><i class="fab fa-instagram"></i> Reel</div>
+                        <h3>Instagram Highlight Reel</h3>
+                        <p>Fast-paced social media reel with beat-synced transitions and vibrant color treatment.</p>
+                        <div class="ve-card-tools">
+                            <span>CapCut</span>
+                            <span>Audio Sync</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="ve-video-card" data-category="youtube">
+                    <div class="ve-card-thumb">
+                        <img src="assets/video-editor-hero.jpg" alt="YouTube Tech Video Edit">
+                        <div class="ve-card-overlay">
+                            <!-- TODO: Replace with your real video link -->
+                            <a href="#" target="_blank" rel="noopener" class="ve-watch-btn" aria-label="Watch Video">
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="ve-duration-badge">8:43</div>
+                    </div>
+                    <div class="ve-card-info">
+                        <div class="ve-card-type"><i class="fab fa-youtube"></i> YouTube</div>
+                        <h3>Tech Tutorial Edit</h3>
+                        <p>Educational tech tutorial with clean cuts, animated callouts, and crisp audio mastering.</p>
+                        <div class="ve-card-tools">
+                            <span>Premiere Pro</span>
+                            <span>Audio Mixing</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="ve-video-card" data-category="promo">
+                    <div class="ve-card-thumb">
+                        <img src="assets/video-editor-hero.jpg" alt="Business Promotional Video">
+                        <div class="ve-card-overlay">
+                            <!-- TODO: Replace with your real video link -->
+                            <a href="#" target="_blank" rel="noopener" class="ve-watch-btn" aria-label="Watch Video">
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="ve-duration-badge">2:05</div>
+                    </div>
+                    <div class="ve-card-info">
+                        <div class="ve-card-type"><i class="fas fa-bullhorn"></i> Promotional</div>
+                        <h3>Brand Story Video</h3>
+                        <p>Cinematic brand documentary with smooth b-roll, voiceover integration, and warm color grading.</p>
+                        <div class="ve-card-tools">
+                            <span>Premiere Pro</span>
+                            <span>Color Grading</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="ve-video-card" data-category="reel">
+                    <div class="ve-card-thumb">
+                        <img src="assets/video-editor-hero.jpg" alt="Event Highlight Reel">
+                        <div class="ve-card-overlay">
+                            <!-- TODO: Replace with your real video link -->
+                            <a href="#" target="_blank" rel="noopener" class="ve-watch-btn" aria-label="Watch Video">
+                                <i class="fas fa-play"></i>
+                            </a>
+                        </div>
+                        <div class="ve-duration-badge">0:59</div>
+                    </div>
+                    <div class="ve-card-info">
+                        <div class="ve-card-type"><i class="fab fa-instagram"></i> Reel</div>
+                        <h3>Event Highlight Reel</h3>
+                        <p>High-energy event recap with rapid cuts, crowd energy, and cinematic slow-motion moments.</p>
+                        <div class="ve-card-tools">
+                            <span>CapCut</span>
+                            <span>Motion Graphics</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= CONTACT CTA ================= -->
+    <section class="ve-cta-section">
+        <div class="mh-container">
+            <div class="ve-cta-card" data-aos="fade-up" data-aos-duration="900">
+                <h2>Need a video editor<br>for your next project?</h2>
+                <p>Let's discuss your vision. I'll craft something that stops the scroll.</p>
+                <a href="index.html#contact" class="mh-btn-hero-primary">
+                    Get In Touch <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="mh-footer-redesigned">
+        <div class="mh-container">
+            <div class="mh-footer-grid-pro">
+
+                <div class="mh-footer-brand-col">
+                    <a href="index.html" class="mh-brand-logo">M. Hassan<span class="mh-accent-dot">.</span></a>
+                    <p class="mh-footer-text">Full-Stack Developer &amp; Video Editor from Pakistan. Building and editing with passion.</p>
+                    <div class="mh-footer-socials">
+                        <a href="#" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div class="mh-footer-links-col">
+                    <h3><i class="fas fa-link"></i> Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-angle-right"></i> Home</a></li>
+                        <li><a href="index.html#about"><i class="fas fa-angle-right"></i> About</a></li>
+                        <li><a href="index.html#projects"><i class="fas fa-angle-right"></i> Projects</a></li>
+                        <li><a href="video-editor.html"><i class="fas fa-angle-right"></i> Video Edits</a></li>
+                        <li><a href="index.html#contact"><i class="fas fa-angle-right"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="mh-footer-contact-col">
+                    <h3><i class="fas fa-address-book"></i> Get in Touch</h3>
+                    <ul class="mh-footer-contact-list">
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <span>Email Me</span>
+                                <a href="mailto:hello@mhassan.dev">hello@mhassan.dev</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fab fa-whatsapp"></i>
+                            <div>
+                                <span>WhatsApp</span>
+                                <a href="https://wa.me/923328847147" target="_blank" rel="noopener">+92 332 884 7147</a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="mh-footer-bottom-bar">
+                <p class="mh-copyright">&copy; 2026 Muhammad Hassan. Crafted with passion &amp; precision.</p>
+                <a href="#" class="mh-btn-back-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ easing: 'ease-out-cubic', offset: 60, once: false });
+
+        // ===== Theme Toggle (uses same 'theme' key as main site) =====
+        const themeBtn = document.getElementById('mh-theme-toggle');
+        const themeIcon = document.getElementById('mh-theme-icon');
+        const savedTheme = localStorage.getItem('theme');
+
+        if (savedTheme === 'dark') {
+            document.body.setAttribute('data-theme', 'dark');
+            themeIcon.classList.replace('fa-moon', 'fa-sun');
+        }
+
+        themeBtn.addEventListener('click', () => {
+            const isDark = document.body.getAttribute('data-theme') === 'dark';
+            if (isDark) {
+                document.body.removeAttribute('data-theme');
+                localStorage.setItem('theme', 'light');
+                themeIcon.classList.replace('fa-sun', 'fa-moon');
+            } else {
+                document.body.setAttribute('data-theme', 'dark');
+                localStorage.setItem('theme', 'dark');
+                themeIcon.classList.replace('fa-moon', 'fa-sun');
+            }
+        });
+
+        // ===== Mobile Hamburger =====
+        const hamburger = document.getElementById('mh-hamburger');
+        const navLinks = document.getElementById('mh-nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            const icon = hamburger.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+        });
+
+        // ===== Video Cards Filter =====
+        const filterBtns = document.querySelectorAll('.ve-filter-btn');
+        const videoCards = document.querySelectorAll('.ve-video-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+                videoCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'flex';
+                        card.style.flexDirection = 'column';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
